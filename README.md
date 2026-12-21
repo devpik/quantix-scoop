@@ -24,3 +24,21 @@ scoop install quantix/quantix-backup quantix/quantix-pdf quantix/quantix-remote
 
 - **Website:** https://www.2048quantix.com
 - **Quantix Suite Showcase & Winget/Chocolatey Manifests:** https://github.com/devpik/quantix-suite
+
+## Quantix Free Tools (13 Signed Portable Utilities + Toolkit)
+
+```powershell
+scoop bucket add quantix https://github.com/devpik/quantix-scoop
+
+# Install the full 10-app SysAdmin Toolkit at once
+scoop install quantix/quantix-sysadmin-toolkit
+
+# Or install individual tools
+scoop install quantix/quantix-portwatch quantix/quantix-disklens quantix/quantix-foldersync
+scoop install quantix/quantix-winfix quantix/quantix-netdiag quantix/quantix-specsnap
+scoop install quantix/quantix-startup-guard quantix/quantix-hash-verify quantix/quantix-quickwake quantix/quantix-screen-ocr
+scoop install quantix/quantix-daydesk quantix/quantix-stickyboard quantix/quantix-minikanban
+```
+
+- Release: https://github.com/devpik/quantix-suite/releases/tag/free-tools-v1.2.0.0
+- Portal: https://www.2048quantix.com/en/free-tools
